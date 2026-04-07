@@ -17,8 +17,6 @@ while True:
         discount = 0
 
     final_bill = total - discount
-
-    
     print("\nTotal Amount:", total)
     print("Discount:", discount)
     print("Final Bill:", final_bill)
